@@ -1,0 +1,93 @@
+<package xmlns="http://www.idpf.org/2007/opf" xmlns:opf="http://www.idpf.org/2007/opf" unique-identifier="p9781728222028" version="3.0" prefix="calibre: https://calibre-ebook.com">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:title id="id">Sleep Through Insomnia</dc:title>
+    <dc:creator id="id-2">Brandon R Peters</dc:creator>
+    <dc:identifier>calibre:528</dc:identifier>
+    <dc:identifier>uuid:ca479321-5d3a-4322-aafb-7e96b90759d3</dc:identifier>
+    <dc:identifier id="p9781728222028">9781728222028</dc:identifier>
+    <dc:type>Text</dc:type>
+    <dc:format>162 pages</dc:format>
+    <dc:rights>World</dc:rights>
+    <dc:language>en-US</dc:language>
+    <dc:contributor id="id-1">calibre (6.11.0) [https://calibre-ebook.com]</dc:contributor>
+    <dc:date>2020-01-15T00:00:00+00:00</dc:date>
+    <dc:description>&lt;p&gt;&lt;strong&gt;Overhaul your sleep in 6 short weeks&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;When counting sheep fails and the hours of tossing and turning finally stack up, it's time to discover a sleeplessness solution that actually works. Reclaim your sleep, and your life, with an in-depth analysis of insomnia's causes and cures. Whether you're trying to beat your insomnia for the first time or the hundredth, this book will guide you to escaping its destructive influence.&lt;/p&gt;&lt;p&gt;Based on the latest sleep research and Dr. Peters' extensive clinical experience, Sleep Through Insomnia is a proven 6-week cognitive behavioral therapy program that will help anyone find sleep relief. With questionnaires and exercises, this book will help you engage with and improve your sleep habits. Transform your life through CBT-I and learn how to:&lt;/p&gt;&lt;li&gt;&lt;strong&gt;Understand sleep:&lt;/strong&gt; discover the basics of healthy sleep, its role in overall well-being, and the impact of insomnia&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Identify triggers:&lt;/strong&gt;...</dc:description>
+    <dc:publisher>Sourcebooks</dc:publisher>
+    <meta refines="#id" property="title-type">main</meta>
+    <meta refines="#id" property="file-as">Sleep Through Insomnia</meta>
+    <meta property="dcterms:modified">2020-04-04T09:15:00Z</meta>
+    <meta content="My_Cover" name="cover"/>
+    <meta refines="#id-1" property="role" scheme="marc:relators">bkp</meta>
+    <meta refines="#id-2" property="role" scheme="marc:relators">aut</meta>
+    <meta refines="#id-2" property="file-as">Brandon R Peters</meta>
+    <meta property="calibre:author_link_map">{"Brandon R Peters": ""}</meta>
+  </metadata>
+  <manifest>
+    <item href="xhtml/cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="xhtml/title.xhtml" id="title" media-type="application/xhtml+xml"/>
+    <item href="xhtml/copyright.xhtml" id="copyright" media-type="application/xhtml+xml"/>
+    <item href="xhtml/fm01.xhtml" id="fm01" media-type="application/xhtml+xml"/>
+    <item href="xhtml/dedication.xhtml" id="dedication" media-type="application/xhtml+xml"/>
+    <item href="xhtml/fm02.xhtml" id="fm02" media-type="application/xhtml+xml"/>
+    <item href="xhtml/contents.xhtml" id="contents" media-type="application/xhtml+xml"/>
+    <item href="xhtml/fm03.xhtml" id="fm03" media-type="application/xhtml+xml"/>
+    <item href="xhtml/01_chapter01.xhtml" id="chapter01" media-type="application/xhtml+xml"/>
+    <item href="xhtml/02_chapter02.xhtml" id="chapter02" media-type="application/xhtml+xml"/>
+    <item href="xhtml/03_chapter03.xhtml" id="chapter03" media-type="application/xhtml+xml"/>
+    <item href="xhtml/04_chapter04.xhtml" id="chapter04" media-type="application/xhtml+xml"/>
+    <item href="xhtml/05_chapter05.xhtml" id="chapter05" media-type="application/xhtml+xml"/>
+    <item href="xhtml/06_chapter06.xhtml" id="chapter06" media-type="application/xhtml+xml"/>
+    <item href="xhtml/back01.xhtml" id="back01" media-type="application/xhtml+xml"/>
+    <item href="xhtml/back02.xhtml" id="back02" media-type="application/xhtml+xml"/>
+    <item href="xhtml/back03.xhtml" id="back03" media-type="application/xhtml+xml"/>
+    <item href="xhtml/backcover.xhtml" id="backcover" media-type="application/xhtml+xml"/>
+    <item href="toc.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="styles/stylesheet.css" id="css" media-type="text/css"/>
+    <item href="images/author.jpg" id="author" media-type="image/jpeg"/>
+    <item href="images/backcover.jpg" id="backcover-1" media-type="image/jpeg"/>
+    <item href="images/box.jpg" id="p-box" media-type="image/jpeg"/>
+    <item href="images/cover.jpg" id="My_Cover" media-type="image/jpeg"/>
+    <item href="images/drop.jpg" id="drop" media-type="image/jpeg"/>
+    <item href="images/fig1.jpg" id="fig1" media-type="image/jpeg"/>
+    <item href="images/fig10.jpg" id="fig10" media-type="image/jpeg"/>
+    <item href="images/fig11.jpg" id="fig11" media-type="image/jpeg"/>
+    <item href="images/fig13.jpg" id="fig13" media-type="image/jpeg"/>
+    <item href="images/fig14.jpg" id="fig14" media-type="image/jpeg"/>
+    <item href="images/fig2.jpg" id="fig2" media-type="image/jpeg"/>
+    <item href="images/fig3.jpg" id="fig3" media-type="image/jpeg"/>
+    <item href="images/fig4.jpg" id="fig4" media-type="image/jpeg"/>
+    <item href="images/fig5.jpg" id="fig5" media-type="image/jpeg"/>
+    <item href="images/fig6.jpg" id="fig6" media-type="image/jpeg"/>
+    <item href="images/fig7.jpg" id="fig7" media-type="image/jpeg"/>
+    <item href="images/fig8.jpg" id="fig8" media-type="image/jpeg"/>
+    <item href="images/fig9.jpg" id="fig9" media-type="image/jpeg"/>
+    <item href="images/p-153.jpg" id="p-153" media-type="image/jpeg"/>
+    <item href="images/p-xv.jpg" id="p-xv" media-type="image/jpeg"/>
+    <item href="images/title_001.jpg" id="title-001" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover"/>
+    <itemref idref="title"/>
+    <itemref idref="copyright"/>
+    <itemref idref="fm01"/>
+    <itemref idref="dedication"/>
+    <itemref idref="fm02"/>
+    <itemref idref="contents"/>
+    <itemref idref="fm03"/>
+    <itemref idref="chapter01"/>
+    <itemref idref="chapter02"/>
+    <itemref idref="chapter03"/>
+    <itemref idref="chapter04"/>
+    <itemref idref="chapter05"/>
+    <itemref idref="chapter06"/>
+    <itemref idref="back01"/>
+    <itemref idref="back02"/>
+    <itemref idref="back03"/>
+    <itemref idref="backcover"/>
+  </spine>
+  <guide>
+    <reference href="xhtml/cover.xhtml" title="Cover Image" type="cover"/>
+    <reference href="xhtml/contents.xhtml" title="Table of Contents" type="toc"/>
+  </guide>
+</package>

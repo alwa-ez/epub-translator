@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns:ncx="http://www.daisy.org/z3986/2005/ncx/" xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en-US">
+<head>
+<meta name="dtb:uid" content="9781728222028"/>
+<meta name="dtb:depth" content="1"/>
+<meta name="dtb:totalPageCount" content="0"/>
+<meta name="dtb:maxPageNumber" content="0"/>
+</head>
+<docTitle><text>Sleep Through Insomnia</text></docTitle>
+<docAuthor><text>Brandon R. Peters, MD</text></docAuthor>
+<navMap>
+<navPoint id="navPoint1" playOrder="1"><navLabel><text>Front Cover</text></navLabel><content src="xhtml/cover.xhtml"/></navPoint>
+<navPoint id="navPoint2" playOrder="2"><navLabel><text>Title Page</text></navLabel><content src="xhtml/title.xhtml"/></navPoint>
+<navPoint id="navPoint3" playOrder="3"><navLabel><text>Copyright</text></navLabel><content src="xhtml/copyright.xhtml"/></navPoint>
+<navPoint id="navPoint4" playOrder="4"><navLabel><text>Notice</text></navLabel><content src="xhtml/fm01.xhtml"/></navPoint>
+<navPoint id="navPoint5" playOrder="5"><navLabel><text>Contents</text></navLabel><content src="xhtml/contents.xhtml"/></navPoint>
+<navPoint id="navPoint6" playOrder="6"><navLabel><text>Foreword</text></navLabel><content src="xhtml/fm03.xhtml"/></navPoint>
+<navPoint id="navPoint7" playOrder="7"><navLabel><text>Week 1: Program Goals and Sleep Needs</text></navLabel><content src="xhtml/01_chapter01.xhtml"/>
+<navPoint id="navPoint8" playOrder="8"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/01_chapter01.xhtml#h1-1"/></navPoint>
+<navPoint id="navPoint9" playOrder="9"><navLabel><text>Health Screening and Exclusions</text></navLabel><content src="xhtml/01_chapter01.xhtml#h1-2"/></navPoint>
+<navPoint id="navPoint10" playOrder="10"><navLabel><text>Basics of Sleep</text></navLabel><content src="xhtml/01_chapter01.xhtml#h1-3"/></navPoint>
+<navPoint id="navPoint11" playOrder="11"><navLabel><text>Sleep Changes with Aging</text></navLabel><content src="xhtml/01_chapter01.xhtml#h1-4"/></navPoint>
+<navPoint id="navPoint12" playOrder="12"><navLabel><text>How Much Sleep Do You Need?</text></navLabel><content src="xhtml/01_chapter01.xhtml#h1-5"/></navPoint>
+<navPoint id="navPoint13" playOrder="13"><navLabel><text>What Is Insomnia? Discovering the Causes of Insomnia</text></navLabel><content src="xhtml/01_chapter01.xhtml#h1-6"/></navPoint>
+<navPoint id="navPoint14" playOrder="14"><navLabel><text>Introduction to the Sleep Log</text></navLabel><content src="xhtml/01_chapter01.xhtml#h1-7"/></navPoint>
+<navPoint id="navPoint15" playOrder="15"><navLabel><text>Setting Program Goals</text></navLabel><content src="xhtml/01_chapter01.xhtml#h1-8"/></navPoint>
+<navPoint id="navPoint16" playOrder="16"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/01_chapter01.xhtml#h1-9"/></navPoint>
+<navPoint id="navPoint17" playOrder="17"><navLabel><text>Week 1 Goals</text></navLabel><content src="xhtml/01_chapter01.xhtml#h1-10"/></navPoint></navPoint>
+<navPoint id="navPoint18" playOrder="18"><navLabel><text>Week 2: Sleep Consolidation and CBT-I</text></navLabel><content src="xhtml/02_chapter02.xhtml"/>
+<navPoint id="navPoint19" playOrder="19"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/02_chapter02.xhtml#h1-11"/></navPoint>
+<navPoint id="navPoint20" playOrder="20"><navLabel><text>How to Analyze a Sleep Log</text></navLabel><content src="xhtml/02_chapter02.xhtml#h1-12"/></navPoint>
+<navPoint id="navPoint21" playOrder="21"><navLabel><text>How Sleep Is Regulated</text></navLabel><content src="xhtml/02_chapter02.xhtml#h1-13"/></navPoint>
+<navPoint id="navPoint22" playOrder="22"><navLabel><text>Night Owls and Morning Larks: Circadian Disorders</text></navLabel><content src="xhtml/02_chapter02.xhtml#h1-14"/></navPoint>
+<navPoint id="navPoint23" playOrder="23"><navLabel><text>Introduction to CBT-I Concepts</text></navLabel><content src="xhtml/02_chapter02.xhtml#h1-15"/></navPoint>
+<navPoint id="navPoint24" playOrder="24"><navLabel><text>Does CBT-I Work?</text></navLabel><content src="xhtml/02_chapter02.xhtml#h1-16"/></navPoint>
+<navPoint id="navPoint25" playOrder="25"><navLabel><text>Identifying Ways to Promote Sleep and Wakefulness</text></navLabel><content src="xhtml/02_chapter02.xhtml#h1-17"/></navPoint>
+<navPoint id="navPoint26" playOrder="26"><navLabel><text>Beginning the Process of Change</text></navLabel><content src="xhtml/02_chapter02.xhtml#h1-18"/></navPoint>
+<navPoint id="navPoint27" playOrder="27"><navLabel><text>Consolidating Sleep to Improve Insomnia</text></navLabel><content src="xhtml/02_chapter02.xhtml#h1-19"/></navPoint>
+<navPoint id="navPoint28" playOrder="28"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/02_chapter02.xhtml#h1-20"/></navPoint>
+<navPoint id="navPoint29" playOrder="29"><navLabel><text>Week 2 Goals</text></navLabel><content src="xhtml/02_chapter02.xhtml#h1-21"/></navPoint></navPoint>
+<navPoint id="navPoint30" playOrder="30"><navLabel><text>Week 3: Sleep Extension and Conditioning</text></navLabel><content src="xhtml/03_chapter03.xhtml"/>
+<navPoint id="navPoint31" playOrder="31"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-22"/></navPoint>
+<navPoint id="navPoint32" playOrder="32"><navLabel><text>Assessing Changes after Sleep Consolidation</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-23"/></navPoint>
+<navPoint id="navPoint33" playOrder="33"><navLabel><text>Optimize Conditioning with Stimulus Control</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-24"/></navPoint>
+<navPoint id="navPoint34" playOrder="34"><navLabel><text>Improve Wakefulness and Enjoy Your Mornings</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-25"/></navPoint>
+<navPoint id="navPoint35" playOrder="35"><navLabel><text>How Sleeping Pills Work and the Risks</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-26"/></navPoint>
+<navPoint id="navPoint36" playOrder="36"><navLabel><text>The Major Classes of Sleeping Pills</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-27"/></navPoint>
+<navPoint id="navPoint37" playOrder="37"><navLabel><text>How Effective Are Sleeping Pills Really?</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-28"/></navPoint>
+<navPoint id="navPoint38" playOrder="38"><navLabel><text>Effects of Sleeping Pills on Sleep Parameters Based on Research</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-29"/></navPoint>
+<navPoint id="navPoint39" playOrder="39"><navLabel><text>The Dark Side of Sleeping Pills</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-30"/></navPoint>
+<navPoint id="navPoint40" playOrder="40"><navLabel><text>Sleep Efficiency and Beginning Sleep Extension</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-31"/></navPoint>
+<navPoint id="navPoint41" playOrder="41"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-32"/></navPoint>
+<navPoint id="navPoint42" playOrder="42"><navLabel><text>Week 3 Goals</text></navLabel><content src="xhtml/03_chapter03.xhtml#h1-33"/></navPoint></navPoint>
+<navPoint id="navPoint43" playOrder="43"><navLabel><text>Week 4: Relaxation Techniques and Mindfulness</text></navLabel><content src="xhtml/04_chapter04.xhtml"/>
+<navPoint id="navPoint44" playOrder="44"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-34"/></navPoint>
+<navPoint id="navPoint45" playOrder="45"><navLabel><text>The Impacts of Mood on Sleep</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-35"/></navPoint>
+<navPoint id="navPoint46" playOrder="46"><navLabel><text>Connecting Sleep-Related Thoughts to Emotions</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-36"/></navPoint>
+<navPoint id="navPoint47" playOrder="47"><navLabel><text>False Beliefs Interfere with Normal Sleep</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-37"/></navPoint>
+<navPoint id="navPoint48" playOrder="48"><navLabel><text>Changing Thoughts with Cognitive Therapy</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-38"/></navPoint>
+<navPoint id="navPoint49" playOrder="49"><navLabel><text>The Application of Mindfulness to Sleep</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-39"/></navPoint>
+<navPoint id="navPoint50" playOrder="50"><navLabel><text>Managing Stress with a List and Scheduled Worry Time</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-40"/></navPoint>
+<navPoint id="navPoint51" playOrder="51"><navLabel><text>Creating a List of Ways to Cope with Stress</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-41"/></navPoint>
+<navPoint id="navPoint52" playOrder="52"><navLabel><text>Using Relaxation Techniques to Fall Asleep Faster</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-42"/></navPoint>
+<navPoint id="navPoint53" playOrder="53"><navLabel><text>Continuing Sleep Extension to Meet Program Goals</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-43"/></navPoint>
+<navPoint id="navPoint54" playOrder="54"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-44"/></navPoint>
+<navPoint id="navPoint55" playOrder="55"><navLabel><text>Week 4 Goals</text></navLabel><content src="xhtml/04_chapter04.xhtml#h1-45"/></navPoint></navPoint>
+<navPoint id="navPoint56" playOrder="56"><navLabel><text>Week 5: Coexisting Disorders and Health Impacts</text></navLabel><content src="xhtml/05_chapter05.xhtml"/>
+<navPoint id="navPoint57" playOrder="57"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/05_chapter05.xhtml#h1-46"/></navPoint>
+<navPoint id="navPoint58" playOrder="58"><navLabel><text>Strengths and Weaknesses of Program Adherence</text></navLabel><content src="xhtml/05_chapter05.xhtml#h1-47"/></navPoint>
+<navPoint id="navPoint59" playOrder="59"><navLabel><text>Causes of Fatigue and Reasons for Feeling Tired</text></navLabel><content src="xhtml/05_chapter05.xhtml#h1-48"/></navPoint>
+<navPoint id="navPoint60" playOrder="60"><navLabel><text>What If It Is Not Just Insomnia?</text></navLabel><content src="xhtml/05_chapter05.xhtml#h1-49"/></navPoint>
+<navPoint id="navPoint61" playOrder="61"><navLabel><text>Health Impacts and Consequences of Poor Sleep</text></navLabel><content src="xhtml/05_chapter05.xhtml#h1-50"/></navPoint>
+<navPoint id="navPoint62" playOrder="62"><navLabel><text>Improving Sleep Hygiene and Habits</text></navLabel><content src="xhtml/05_chapter05.xhtml#h1-51"/></navPoint>
+<navPoint id="navPoint63" playOrder="63"><navLabel><text>When to Seek Further Help</text></navLabel><content src="xhtml/05_chapter05.xhtml#h1-52"/></navPoint>
+<navPoint id="navPoint64" playOrder="64"><navLabel><text>Further Sleep Extension to Meet Program Goals</text></navLabel><content src="xhtml/05_chapter05.xhtml#h1-53"/></navPoint>
+<navPoint id="navPoint65" playOrder="65"><navLabel><text>Conclusion</text></navLabel><content src="xhtml/05_chapter05.xhtml#h1-54"/></navPoint>
+<navPoint id="navPoint66" playOrder="66"><navLabel><text>Week 5 Goals</text></navLabel><content src="xhtml/05_chapter05.xhtml#h1-55"/></navPoint></navPoint>
+<navPoint id="navPoint67" playOrder="67"><navLabel><text>Week 6: Lasting Change and Preventing Relapse</text></navLabel><content src="xhtml/06_chapter06.xhtml"/>
+<navPoint id="navPoint68" playOrder="68"><navLabel><text>Learning Objectives</text></navLabel><content src="xhtml/06_chapter06.xhtml#h1-56"/></navPoint>
+<navPoint id="navPoint69" playOrder="69"><navLabel><text>Reflecting on the Most Helpful Aspects of the Program</text></navLabel><content src="xhtml/06_chapter06.xhtml#h1-57"/></navPoint>
+<navPoint id="navPoint70" playOrder="70"><navLabel><text>Revisiting Your Program Goals</text></navLabel><content src="xhtml/06_chapter06.xhtml#h1-58"/></navPoint>
+<navPoint id="navPoint71" playOrder="71"><navLabel><text>Creating a Sleep Schedule to Meet Sleep Needs</text></navLabel><content src="xhtml/06_chapter06.xhtml#h1-59"/></navPoint>
+<navPoint id="navPoint72" playOrder="72"><navLabel><text>How to Prevent Relapses of Chronic Insomnia</text></navLabel><content src="xhtml/06_chapter06.xhtml#h1-60"/></navPoint>
+<navPoint id="navPoint73" playOrder="73"><navLabel><text>Answering a Few Frequently Asked Questions (FAQs)</text></navLabel><content src="xhtml/06_chapter06.xhtml#h1-61"/></navPoint>
+<navPoint id="navPoint74" playOrder="74"><navLabel><text>Conclusion: A Final Word from Dr. Peters</text></navLabel><content src="xhtml/06_chapter06.xhtml#h1-62"/></navPoint>
+<navPoint id="navPoint75" playOrder="75"><navLabel><text>Ongoing Sleep Goals</text></navLabel><content src="xhtml/06_chapter06.xhtml#h1-63"/></navPoint></navPoint>
+<navPoint id="navPoint76" playOrder="76"><navLabel><text>Sleep Logs</text></navLabel><content src="xhtml/back01.xhtml"/></navPoint>
+<navPoint id="navPoint77" playOrder="77"><navLabel><text>References</text></navLabel><content src="xhtml/back02.xhtml"/></navPoint>
+<navPoint id="navPoint78" playOrder="78"><navLabel><text>About the Author</text></navLabel><content src="xhtml/back03.xhtml"/></navPoint>
+<navPoint id="navPoint79" playOrder="79"><navLabel><text>Back Cover</text></navLabel><content src="xhtml/backcover.xhtml"/></navPoint>
+</navMap>
+</ncx>
